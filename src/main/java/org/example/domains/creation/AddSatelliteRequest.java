@@ -1,6 +1,6 @@
-package org.example.domains.requests;
+package org.example.domains.creation;
 
-import org.example.domains.satellites.SatelliteParam;
+import org.example.domains.creation.params.SatelliteParam;
 
 import java.util.List;
 

@@ -1,9 +1,10 @@
 package org.example.factory;
 
+import org.example.domains.creation.params.CommunicationSatelliteParam;
+import org.example.domains.creation.params.ImagingSatelliteParam;
 import org.example.domains.satellites.*;
 import org.example.factory.impl.CommunicationSatelliteFactory;
 import org.example.factory.impl.ImagingSatelliteFactory;
-import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

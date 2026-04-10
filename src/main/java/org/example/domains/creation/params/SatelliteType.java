@@ -1,4 +1,4 @@
-package org.example.domains.satellites;
+package org.example.domains.creation.params;
 
 public enum SatelliteType {
     IMAGE,

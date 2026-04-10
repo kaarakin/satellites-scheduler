@@ -1,14 +1,13 @@
 package org.example.factory;
 
 import org.example.domains.requests.AddSatelliteRequest;
-import org.example.domains.requests.MissionRequest;
-import org.example.domains.requests.MissionTargetType;
-import org.example.domains.satellites.CommunicationSatelliteParam;
-import org.example.domains.satellites.ImagingSatelliteParam;
+import org.example.domains.mission.MissionRequest;
+import org.example.domains.mission.MissionTargetType;
+import org.example.domains.creation.params.CommunicationSatelliteParam;
+import org.example.domains.creation.params.ImagingSatelliteParam;
 import org.example.domains.satellites.Satellite;
 import org.example.domains.satellites.SatelliteConstellation;
 import org.example.repository.ConstellationRepository;
-import org.example.services.SpaceOperationCenterService;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

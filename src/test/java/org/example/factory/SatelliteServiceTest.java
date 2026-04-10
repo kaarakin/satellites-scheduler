@@ -1,10 +1,9 @@
 package org.example.factory;
 
 import org.example.domains.satellites.ImagingSatellite;
-import org.example.domains.satellites.ImagingSatelliteParam;
+import org.example.domains.creation.params.ImagingSatelliteParam;
 import org.example.domains.satellites.Satellite;
-import org.example.domains.satellites.SatelliteParam;
-import org.example.services.SatelliteService;
+import org.example.domains.creation.params.SatelliteParam;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

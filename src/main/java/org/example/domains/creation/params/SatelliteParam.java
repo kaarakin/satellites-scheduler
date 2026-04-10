@@ -1,4 +1,4 @@
-package org.example.domains.satellites;
+package org.example.domains.creation.params;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
@@ -12,7 +12,7 @@ import lombok.Getter;
 )
 @JsonSubTypes({
         @JsonSubTypes.Type(value = CommunicationSatelliteParam.class, name = "COMMUNICATION"),
-        @JsonSubTypes.Type(value =ImagingSatelliteParam.class, name = "IMAGE")
+        @JsonSubTypes.Type(value = ImagingSatelliteParam.class, name = "IMAGE")
 })
 @AllArgsConstructor
 @Getter

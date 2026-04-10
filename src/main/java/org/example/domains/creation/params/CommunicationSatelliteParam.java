@@ -1,4 +1,4 @@
-package org.example.domains.satellites;
+package org.example.domains.creation.params;
 
 import lombok.Getter;
 
